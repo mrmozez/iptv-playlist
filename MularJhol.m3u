@@ -125,15 +125,7 @@ http://fortv.cc:8080/live/yd6H5yb2kK/nrkVd2ex3X/125795.ts
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Sony MAX HD
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/151.ts
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Sony MAX
-http://103.135.253.32:8080/Sony-Max-HD/index.m3u8#skym3u.dev
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Sony MAX
-https://prod-linear-media.toffeelive.com/cdn/live/sony_max/playlist.m3u8?edge-cache-token=Expires=1792675821~Starts=1792672221~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZGQzMjNhYmQtZDAyNS00OTQxLWIwMGItZjJlMTJlOTY3YzUxIn0~Signature=pWi78qWBPJU_YCmArDUvHDOzb2YU82yyLGC4ZPmTpy6lwYjHr0IgyCv3sLyATxQW__MSLj5Mw9Z1FB1I-8AYDg
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Sony MAX
-https://drk6xq0vhn.gpcdn.net/live/max_hd_abr/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Sony MAX HD
-https://drk6xq0vhn.gpcdn.net/live/sony_max_sd_abr/index.m3u8
-#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Sony MAX
-http://dvltv.cc/play/uxN8_xYmP3o_GFqK372_h0yDhuPjajDECpj9_HmBbtk
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Sony KAL
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
